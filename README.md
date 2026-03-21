@@ -1,10 +1,12 @@
-### Hi, my name is Khanh, an HR Data Analyst base in Vietnam
+### Hi, my name is Khanh, I come from a background in People Operations and Data
 
-I have 4 years of experience in HR, working across both HR operations and data support, mainly in education and service sectors. I have several projects built on real data which you can explore here, certain details have been intentionally anonymized or masked to comply with data privacy and confidentiality requirements
+Over the past 5 years, working in HR has helped me see how people related decisions directly shape how a business runs. That’s also where I started using data - not just to track metrics but to understand what’s actually happening behind them and why
 
-I work a lot with HR processes and people metrics such as hiring performance, turnover rate, background check and furthermore to understand where problems come from. From there, I build dashboards and insights that help HR teams see issues more clearly and make better decisions
+I’m particularly interested in using data to uncover insights and turn them into a foundation for better, more practical decisions, especially in areas where operations and people intersect
 
-I’m looking for an opportunity in an HR Data / People Analytics team, preferably in a fast-growing environment where data is actually used to improve how things work
+I’ve worked with metrics like hiring performance, turnover and process related data, but what matters more to me is how those insights can help teams improve how things actually work day to day
+
+I’m now looking for opportunities where I can continue doing this in a more business focused environment
 
 ### Tools I use:
 
